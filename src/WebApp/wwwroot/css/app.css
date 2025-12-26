@@ -232,8 +232,37 @@
     src: url('../fonts/open-sans-v36-latin-800italic.woff2') format('woff2');
 }
 
+:root {
+    --bg-color: #fff;
+    --text-color: #000;
+    --header-text-color: #fff;
+    --border-color: #444;
+    --button-bg: #000;
+    --button-text: #fff;
+    --button-secondary-bg: #fff;
+    --button-secondary-text: #000;
+    --card-bg: #f9f9f9;
+    --card-border: #e0e0e0;
+}
+
+[data-theme="dark"] {
+    --bg-color: #1a1a1a;
+    --text-color: #f0f0f0;
+    --header-text-color: #fff;
+    --border-color: #555;
+    --button-bg: #fff;
+    --button-text: #000;
+    --button-secondary-bg: #333;
+    --button-secondary-text: #fff;
+    --card-bg: #2a2a2a;
+    --card-border: #444;
+}
+
 body {
     font-family: 'Plus Jakarta Sans';
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .container {
@@ -254,14 +283,14 @@ body {
 }
 
 .button.button-primary {
-    background: #000;
-    color: #FFF;
+    background: var(--button-bg);
+    color: var(--button-text);
 }
 
 .button.button.button-secondary {
-    border: 1px solid #444;
-    background: #FFF;
-    color: #000;
+    border: 1px solid var(--border-color);
+    background: var(--button-secondary-bg);
+    color: var(--button-secondary-text);
 }
 
 h1:focus {

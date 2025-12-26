@@ -17,7 +17,7 @@
     padding: 0.5rem 0;
     align-items: center;
     align-self: stretch;
-    border-bottom: 1px solid #D2D2D2;
+    border-bottom: 1px solid var(--card-border);
     flex-grow: 1;
 }
 
@@ -27,7 +27,7 @@
     justify-content: space-between;
     align-items: center;
     align-self: stretch;
-    border-bottom: 1px solid #D2D2D2;
+    border-bottom: 1px solid var(--card-border);
 }
 
 .cart-items .cart-item .catalog-item-info {
@@ -55,6 +55,9 @@
 .cart-items .cart-item .catalog-item-quantity input {
     max-width: 3rem;
     padding: 1rem 0.75rem;
+    background: var(--card-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
 }
 
 .cart-items .cart-item .catalog-item-info img {
@@ -69,7 +72,8 @@
     align-items: flex-start;
     gap: 1rem;
     flex-shrink: 0;
-    background: #F7F7F7;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
 }
 
 .cart-summary-header {
@@ -78,9 +82,9 @@
     justify-content: space-between;
     align-items: center;
     align-self: stretch;
-    border-bottom: 1px solid #000;
+    border-bottom: 1px solid var(--border-color);
     gap: 0.5rem;
-    color: #000;
+    color: var(--text-color);
     font-size: 1.25rem;
     font-weight: 600;
     line-height: 120%;
@@ -93,7 +97,7 @@
     align-items: flex-start;
     gap: 0.5rem;
     align-self: stretch;
-    border-bottom: 1px solid #444;
+    border-bottom: 1px solid var(--border-color);
 }
 
 .cart-summary-breakdown-line {
@@ -101,6 +105,7 @@
     justify-content: space-between;
     align-items: flex-start;
     align-self: stretch;
+    color: var(--text-color);
 }
 
 .cart-summary-total {
@@ -108,19 +113,20 @@
     justify-content: space-between;
     align-items: flex-start;
     align-self: stretch;
+    color: var(--text-color);
 }
 
 .cart-summary .cart-summary-link {
     display: flex;
     align-items: center;
     gap: 0.5rem;
-    color: #000;
+    color: var(--text-color);
     text-decoration: none;
 }
 
 .cart-summary .filter-badge {
-    background: #000;
-    color: #FFF;
+    background: var(--button-bg);
+    color: var(--button-text);
     font-size: 1rem;
     font-weight: 600;
     border-radius: 0.75rem;
